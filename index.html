@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VoltGuard — Smart Sensor for Safer Homes</title>
+  <meta name="description" content="VoltGuard — student STEAM project: smart cable sensor that detects electrical hazards and alerts emergency services." />
+
+  <style>
+    :root{
+      --bg-1:#0f0f0f; --bg-2:#2a2a2a; --accent:#00d9ff; --accent2:#00ffbf; --card:#1b1b1b;
+      --muted:#bfbfbf;
+    }
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Poppins',sans-serif;margin:0;background:linear-gradient(135deg,var(--bg-1),var(--bg-2));color:#fff;line-height:1.5;transition:background 0.3s,color 0.3s}
+    header{background:#141414;padding:32px 16px;text-align:center;position:relative;transition:background 0.3s}
+    header h1{margin:0;font-size:2rem;color:var(--accent);letter-spacing:0.5px}
+    header p{margin:6px 0 0;color:var(--muted)}
+    header img{width:120px;margin-top:12px;border-radius:12px}
+    .toggle-theme{position:absolute;top:16px;right:16px;background:var(--accent2);border:none;padding:6px 12px;border-radius:8px;color:#000;font-weight:600;cursor:pointer}
+
+    nav{position:sticky;top:0;background:#141414;padding:8px 16px;text-align:center;z-index:10;border-bottom:1px solid rgba(255,255,255,0.05);transition:background 0.3s}
+    nav a{margin:0 12px;color:var(--accent);text-decoration:none;font-weight:500}
+
+    main{padding:28px 16px;max-width:1100px;margin:0 auto}
+    section{margin:28px 0;padding:18px;border-radius:12px;opacity:0;transform:translateY(30px);transition:all 0.6s ease-out}
+    section.visible{opacity:1;transform:translateY(0)}
+    section:nth-child(even){background:rgba(255,255,255,0.02)}
+
+    h2{color:var(--accent);margin:0 0 12px;font-size:1.25rem}
+    .lead{max-width:78ch;margin:0 auto;color:#d6d6d6}
+
+    .subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
+    .subject{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.03);transition:transform 0.3s, box-shadow 0.3s}
+    .subject:hover{transform:translateY(-8px);box-shadow:0 12px 24px rgba(0,217,255,0.6)}
+    .subject h3{margin:0 0 8px}
+    .highlight{color:var(--accent2);font-weight:600}
+
+    footer{padding:18px;text-align:center;color:var(--muted);border-top:1px solid rgba(255,255,255,0.02)}
+
+    @media (max-width:520px){
+      header h1{font-size:1.6rem}
+      main{padding:18px}
+      .subjects{grid-template-columns:1fr}
+    }
+
+    body.light{--bg-1:#f5f5f5;--bg-2:#eaeaea;--card:#fff;color:#111}
+    body.light header{background:#e0e0e0}
+    body.light nav{background:#e0e0e0}
+    body.light .highlight{color:#007f5f}
+    body.light .subject:hover{box-shadow:0 12px 24px rgba(0,128,95,0.6)}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>VoltGuard ⚡</h1>
+    <p>Detect. Prevent. Protect. — STEAM project</p>
+    <img src="sensor-photo.jpg" alt="VoltGuard sensor">
+    <button class="toggle-theme">🌞 Light Mode</button>
+  </header>
+
+  <nav>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#science">Science</a>
+    <a href="#benefits">Benefits</a>
+  </nav>
+
+  <main>
+    <section id="how-it-works">
+      <h2>How It Works</h2>
+      <p class="lead">VoltGuard is a compact sensor attached to electrical cables. It monitors current, temperature, and gas signatures. When abnormal patterns appear (overheating, partial discharge, or dangerous gases), VoltGuard sends an automated alert to your phone and directly to the fire department so they can respond before a fire or explosion occurs.</p>
+    </section>
+
+    <section id="science">
+      <h2>The Science Behind VoltGuard</h2>
+      <div class="subjects">
+        <div class="subject">
+          <h3>Physics</h3>
+          <p>Using <span class="highlight">Ohm's Law (V = I·R)</span>, the sensor measures voltage, current and resistance to detect abnormal power flow and overheating that often precede failures.</p>
+        </div>
+
+        <div class="subject">
+          <h3>Chemistry</h3>
+          <p>Insulation breakdown and overheating can produce volatile gases and change surface chemistry. Detecting these gases helps catch failures before combustion starts.</p>
+        </div>
+
+        <div class="subject">
+          <h3>Biology</h3>
+          <p>Early detection reduces risk of smoke inhalation, burns and electric shock — protecting people and pets in the household.</p>
+        </div>
+
+        <div class="subject">
+          <h3>Math</h3>
+          <p>Equations like <span class="highlight">P = V·I</span> and thermal rise models are used to compute safe thresholds and trigger levels for alerts.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="benefits">
+      <h2>Benefits of VoltGuard</h2>
+      <ul style="max-width:760px;margin:12px auto 0;text-align:left;color:#ddd;padding-left:18px">
+        <li><strong>Early Fire Detection:</strong> Detects overheating, electrical faults, and dangerous gases before flames start, reducing risk of fire.</li>
+        <li><strong>Automated Emergency Alerts:</strong> Sends immediate notifications to your phone and directly to the fire department for faster response.</li>
+        <li><strong>Saves Lives:</strong> Reduces risk of burns, electric shock, smoke inhalation, and potential fatalities.</li>
+        <li><strong>Reduces Environmental Impact:</strong> Prevents fires that release CO₂ and toxic smoke, helping protect air quality.</li>
+        <li><strong>Protects Property:</strong> Early detection helps minimize damage to home, electronics, and belongings.</li>
+        <li><strong>Peace of Mind:</strong> Continuous monitoring ensures safety even when you’re away from home.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div style="max-width:1100px;margin:0 auto;padding:12px">© 2025 VoltGuard — Student STEAM Project • Save as <code>index.html</code> and open in your browser</div>
+  </footer>
+
+  <script>
+    // Light/Dark toggle
+    const toggleBtn = document.querySelector('.toggle-theme');
+    toggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('light');
+      toggleBtn.textContent = document.body.classList.contains('light') ? '🌙 Dark Mode' : '🌞 Light Mode';
+    });
+
+    // Fade-in on scroll
+    const sections = document.querySelectorAll('section');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, {threshold:0.2});
+    sections.forEach(sec => observer.observe(sec));
+  </script>
+</body>
+</html>
